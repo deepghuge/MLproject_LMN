@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Generated artifacts (regenerate via pipeline scripts)
+data/lmn_dataset.npz
+results/*.npz
+figs/*.png
+figs/*.pdf
+
+# Keep the placeholder dirs but ignore their content
+!data/.gitkeep
+!results/.gitkeep
+!figs/.gitkeep
+
+# Editor / OS junk
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Optional: keep the input surrogate out of version control if it's large
+data/surrogates_BL_JMabs_3000.npz
